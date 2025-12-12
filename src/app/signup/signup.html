@@ -1,0 +1,30 @@
+<div class="containerWrapper">
+
+    <div class="signupContainer">
+
+        <div class="signupHeader">
+            <h1> Please Sign up </h1>
+        </div>
+
+        <div class="signupInput">
+            <input type="text" [(ngModel)]="nameSignup" placeholder="Name">
+        </div>
+        <div class="signupInput">
+            <input type="email" [(ngModel)]="emailSignup" placeholder="Email">
+        </div>
+        <div class="signupInput">
+            <input type="password" [(ngModel)]="passwordSignup" placeholder="Password">
+        </div>
+        <div class="signupInput">
+            <input type="password" [(ngModel)]="confirmPasswordSignup" placeholder="Confirm Password">
+        </div>
+
+        <div class="signupButton">
+            <button (click)="signUpValidation()"> Sign up now! </button>
+        </div>
+
+        <div class="signupHomeLink">
+            <a routerLink="/"> Home </a>
+        </div>
+</div>
+

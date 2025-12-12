@@ -1,0 +1,79 @@
+.containerWrapper{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #2b5876 0%, #4e4376 100%);
+}
+
+.signupContainer{
+    width: 450px;
+    height: 480px;
+    padding: 40px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.signupHeader{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.signupInput{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.signupInput input{
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+    box-sizing: border-box;
+}
+
+.signupInput input:focus{
+    outline: none;
+    border-color: #667eea;
+}
+
+.signupButton{
+    margin-bottom: 20px;
+}
+
+.signupButton button{
+    width: 100%;
+    padding: 12px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.signupButton button:hover {
+    background: #5568d3;
+}
+
+.signupHomeLink {
+    text-align: center;
+}
+
+.signupHomeLink a {
+    color: #667eea;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.signupHomeLink a:hover {
+    text-decoration: underline;
+}
+

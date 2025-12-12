@@ -1,0 +1,505 @@
+/*.containerWrapper{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #2b5876 0%, #4e4376 100%);
+}
+
+.container{
+    width: 400px;
+    height: 350px;
+    padding: 40px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.loginHeader{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.loginInput{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.loginInput input{
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+    box-sizing: border-box;
+}
+
+.loginInput input:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+.loginButton{
+    margin-bottom: 20px;
+}
+
+.loginButton button {
+    width: 100%;
+    padding: 12px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.loginButton button:hover {
+    background: #5568d3;
+}
+
+.loginSignupLink {
+    text-align: center;
+}
+
+.loginSignupLink a {
+    color: #667eea;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.loginSignupLink a:hover {
+    text-decoration: underline;
+}
+
+*/
+
+/*
+.formPanel h1 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.formPanel p {
+  margin-bottom: 30px;
+}
+
+.loginInput label {
+  font-size: 14px;
+  color: #334155;
+}
+
+.loginInput input {
+  width: 400px;
+  height: 20px;
+  margin-bottom: 1rem;
+  padding: 10px;
+}
+
+*/
+
+/* ============================================
+   REVONLINE LOGIN PAGE - Plain CSS
+   Copy this entire file into your component's CSS
+   ============================================ */
+
+/* --------------------------------------------
+   WRAPPER - Main Container
+   -------------------------------------------- */
+
+/*
+  .containerWrapper
+  - Holds both panels (info and form)
+  - Uses CSS Grid to create two equal columns
+  - Takes up full screen height
+*/
+.containerWrapper {
+  display: grid;
+  grid-template-columns: 60% 40%;
+  min-height: 100vh; /* Full viewport height */
+  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: white;
+}
+
+/* --------------------------------------------
+   LEFT PANEL - Info/Branding Panel
+   -------------------------------------------- */
+
+/*
+  .infoPanel
+  - The blue branded left side
+  - Flexbox column to stack content vertically
+  - Gradient background from bright to dark blue
+*/
+.infoPanel {
+  background-image: url('/assets/revonline-background.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 4rem;
+  /*background: linear-gradient(135deg, #2563eb 0%, #1e40af 50%, #1e3a8a 100%);*/
+  position: relative;
+  overflow: hidden;
+}
+
+/* --------------------------------------------
+   INFO HEADER - Logo/Brand Name
+   -------------------------------------------- */
+
+/*
+  .infoHeader h2
+  - The "RevOnline" brand name
+  - Large white text
+*/
+.infoHeader h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+  margin-bottom: 3rem;
+  letter-spacing: -0.5px;
+}
+
+/* --------------------------------------------
+   INFO SLOGAN - Main Tagline
+   -------------------------------------------- */
+
+/*
+  .infoSlogan
+  - Contains the two heading lines
+*/
+.infoSlogan {
+  margin-bottom: 1.5rem;
+}
+
+/*
+  .infoSlogan h1
+  - Main heading text
+  - Large bold white text
+*/
+.infoSlogan h1 {
+  font-size: 2.75rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.2;
+  margin: 0;
+}
+
+/* --------------------------------------------
+   INFO SUMMARY - Description Paragraph
+   -------------------------------------------- */
+
+/*
+  .infoSummary
+  - Container for the description text
+*/
+.infoSummary {
+  margin-top: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+/*
+  .infoSummary p
+  - The paragraph text
+  - Slightly transparent white for softer look
+*/
+.infoSummary p {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* --------------------------------------------
+   INFO LIST - Feature List with Icons
+   -------------------------------------------- */
+
+/*
+  .info-list
+  - Container for the feature list
+*/
+.info-list {
+  margin-top: 1rem;
+}
+
+/*
+  .info-list ul
+  - Remove default bullet points and padding
+*/
+.info-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+/*
+  .info-list li
+  - Each feature item
+  - Flexbox to align icon and text horizontally
+*/
+.info-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.95rem;
+}
+
+/*
+  .info-list .material-icons
+  - The bolt icons
+  - Circular cyan background
+*/
+.info-list .material-icons {
+  width: 28px;
+  height: 28px;
+  background: rgba(6, 182, 212, 0.25);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  color: #67e8f9;
+  flex-shrink: 0;
+}
+
+/* --------------------------------------------
+   RIGHT PANEL - Form Panel
+   -------------------------------------------- */
+
+/*
+  .formPanel
+  - The white right side with the form
+  - Centers content vertically and horizontally
+*/
+.formPanel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 3rem 4rem;
+  background: #ffffff;
+  max-width: 500px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* --------------------------------------------
+   LOGIN HEADER - Welcome Text
+   -------------------------------------------- */
+
+/*
+  .loginHeader
+  - Container for heading and subtitle
+*/
+.loginHeader {
+  margin-bottom: 2rem;
+}
+
+/*
+  .loginHeader h1
+  - "Welcome back!" heading
+*/
+.loginHeader h1 {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+  margin-bottom: 0.5rem;
+}
+
+/*
+  .loginHeader p
+  - Subtitle text
+*/
+.loginHeader p {
+  color: #64748b;
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* --------------------------------------------
+   LOGIN INPUT - Form Fields
+   -------------------------------------------- */
+
+/*
+  .loginInput
+  - Container for each label + input pair
+*/
+.loginInput {
+  margin-bottom: 1.25rem;
+}
+
+/*
+  .loginInput label
+  - Label text above input
+*/
+.loginInput label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 0.5rem;
+}
+
+/*
+  .loginInput input
+  - The actual text/password input fields
+*/
+.loginInput input {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  font-family: inherit;
+  font-size: 1rem;
+  color: #1e293b;
+  background: #f8fafc;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  outline: none;
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+}
+
+/*
+  Placeholder text styling
+*/
+.loginInput input::placeholder {
+  color: #64748b;
+}
+
+/*
+  Hover state - slightly darker background
+*/
+.loginInput input:hover {
+  background: #f1f5f9;
+}
+
+/*
+  Focus state - white background, blue border, subtle shadow
+*/
+.loginInput input:focus {
+  background: #ffffff;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+/* --------------------------------------------
+   LOGIN BUTTON - Submit Button
+   -------------------------------------------- */
+
+/*
+  .loginButton
+  - Container for the button
+*/
+.loginButton {
+  margin-top: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+/*
+  .loginButton button
+  - The "Log in" button
+  - Gradient background with hover effects
+*/
+.loginButton button {
+  width: 100%;
+  padding: 0.95rem;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.3);
+  transition: all 0.2s ease;
+}
+
+/*
+  Hover state - button lifts up
+*/
+.loginButton button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px -2px rgba(37, 99, 235, 0.4);
+}
+
+/*
+  Active state - button presses down
+*/
+.loginButton button:active {
+  transform: translateY(0);
+}
+
+/* --------------------------------------------
+   LOGIN SIGNUP LINK - Bottom Link
+   -------------------------------------------- */
+
+/*
+  .loginSignupLink
+  - Container for the sign up prompt
+*/
+.loginSignupLink {
+  text-align: center;
+}
+
+/*
+  .loginSignupLink label
+  - The text "Don't have an account?"
+*/
+.loginSignupLink label {
+  font-size: 0.95rem;
+  color: #64748b;
+}
+
+/*
+  .loginSignupLink a
+  - The "Sign up now" link
+*/
+.loginSignupLink a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.loginSignupLink a:hover {
+  color: #1e40af;
+  text-decoration: underline;
+}
+
+/* --------------------------------------------
+   RESPONSIVE - Mobile Adjustments
+   -------------------------------------------- */
+
+/*
+  On screens smaller than 1024px:
+  - Stack panels vertically
+  - Hide the info panel (optional)
+*/
+@media (max-width: 1024px) {
+  .containerWrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .infoPanel {
+    display: none; /* Hide on mobile, or remove this line to show it */
+  }
+
+  .formPanel {
+    padding: 2rem;
+    max-width: 100%;
+  }
+}

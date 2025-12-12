@@ -1,0 +1,56 @@
+<!-- Wrapper to hold all contents -->
+<div class="containerWrapper">
+  <!-- Left-hand side of the Login screen -->
+  <div class="infoPanel">
+    <div class="infoHeader">
+      <h2>RevOnline</h2>
+    </div>
+
+    <div class="infoSlogan">
+      <h1>Your Business.</h1>
+      <h1 id="styledHeading" style="color: #06b6d4">Simplified.</h1>
+    </div>
+
+    <div class="infoSummary">
+      <p>
+        Revelation delivers a powerful, end-to-end business management <br />
+        platform designed to give you clarity, control, <br />
+        and confidence. From sales and stock to financials and <br />
+        manufacturing, everything works together to help you run your business smarter.
+      </p>
+    </div>
+
+    <div class="info-list">
+      <ul>
+        <li><span class="material-icons">bolt</span>Professional invoicing made simple.</li>
+        <li><span class="material-icons">bolt</span>Real-time Stock control.</li>
+        <li><span class="material-icons">bolt</span>Secured cloud based anywhere.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Right-hand side of the Login screen -->
+  <div class="formPanel">
+    <div class="loginHeader">
+      <h1>Welcome back!</h1>
+      <p>Please enter your details to log in</p>
+    </div>
+
+    <div class="loginInput">
+      <label>Email address <br /></label>
+      <input type="text" [(ngModel)]="email" placeholder="Enter your Email" />
+    </div>
+    <div class="loginInput">
+      <label>Password <br /></label>
+      <input type="password" [(ngModel)]="password" placeholder="Enter your Password" />
+    </div>
+
+    <div class="loginButton">
+      <button (click)="loginValidation()">Log in</button>
+    </div>
+
+    <div class="loginSignupLink">
+      <label>Don't have an account? <a routerLink="signup">Sign up now</a></label>
+    </div>
+  </div>
+</div>
